@@ -1,0 +1,65 @@
+{
+  "version": "1.0",
+  "rules": [
+    {
+      "keyword": "password",
+      "references": [
+        "PR.AC-1",
+        "A.9.2.1"
+      ]
+    },
+    {
+      "keyword": "mfa",
+      "references": [
+        "PR.AC-1"
+      ]
+    },
+    {
+      "keyword": "multi-factor",
+      "references": [
+        "PR.AC-1"
+      ]
+    },
+    {
+      "keyword": "patch",
+      "references": [
+        "DE.AE-1",
+        "A.12.6.1"
+      ]
+    },
+    {
+      "keyword": "vulnerability",
+      "references": [
+        "DE.AE-1",
+        "A.12.6.1"
+      ]
+    },
+    {
+      "keyword": "firewall",
+      "references": [
+        "PR.PT-3",
+        "A.13.1.1"
+      ]
+    },
+    {
+      "keyword": "network",
+      "references": [
+        "A.13.1.1"
+      ]
+    },
+    {
+      "keyword": "incident",
+      "references": [
+        "RS.RP-1",
+        "A.16.1.1"
+      ]
+    },
+    {
+      "keyword": "response",
+      "references": [
+        "RS.RP-1",
+        "A.16.1.1"
+      ]
+    }
+  ]
+}
